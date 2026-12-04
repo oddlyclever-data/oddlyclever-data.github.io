@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://olivierlechaux-cyber.github.io/web-data-index/sitemap.xml
